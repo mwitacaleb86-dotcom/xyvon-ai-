@@ -40,7 +40,7 @@ h1, h2, h3, p, span, label, div {
 GEMINI_KEY = st.secrets.get("GEMINI_KEY", os.environ.get("GEMINI_KEY", ""))
 if GEMINI_KEY:
     genai.configure(api_key=GEMINI_KEY)
-    model = genai.GenerativeModel('gemini-1.5-flash')
+    model = genai.GenerativeModel('gemini 2.5-flash')
 else:
     model = None
 
