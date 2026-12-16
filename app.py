@@ -30,7 +30,7 @@ button[data-baseweb="tab"][aria-selected="true"] p { color: #2E00FF !important; 
 GEMINI_KEY = st.secrets.get("GEMINI_KEY", os.environ.get("GEMINI_KEY", ""))
 if GEMINI_KEY:
     client = genai.Client(api_key=GEMINI_KEY)
-    model = "gemini-2.0-flash"
+    model = "gemini-3.8-flash"
 else:
     client = None
     model = None
